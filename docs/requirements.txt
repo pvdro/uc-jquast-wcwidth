@@ -1,4 +1,2 @@
 Sphinx
-sphinx-paramlinks
 sphinx_rtd_theme
-sphinxcontrib-manpage
